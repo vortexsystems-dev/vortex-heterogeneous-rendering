@@ -1,0 +1,8 @@
+{
+  "name": "VORTEX MESH — Heterogeneous Multi-GPU Research Monograph",
+  "description": "Deep technical research monograph, mathematical simulator, and GitHub publication suite for VORTEX MESH: a heterogeneous cooperative multi-GPU rendering architecture by Ilija Veljkovic, funded by Vortex Systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
